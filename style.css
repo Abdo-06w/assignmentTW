@@ -1,6 +1,11 @@
 :root{
     --nav-bg: rgba(255, 255, 255, 0.6);
     --nav-color: rgb(73, 96, 129);
+    --footer-bg: red;
+
+    --projects-container-bg: rgba(255, 255, 255, 0.316);
+    --intro-bg: cyan;
+    --article-bg: yellow;
 
 }
 
@@ -44,7 +49,7 @@ body {
     color: var(--nav-color)
 }
 
-@media (max-width: 576px) {
+@media (max-width: 767px) {
     
     .nav{
         height: 3rem;
@@ -56,14 +61,62 @@ body {
     
 }
 
-/* -----END NAVBAR ----- */
+/* ----- END NAVBAR ----- */
 
 
 .intro{
-    background-color: red; 
     text-align: center; 
+    margin-top: 2rem;
+    padding: 2rem;
+    background-color: var(--intro-bg);
 }
 
 .projects{
-    background-color: green;
+    background-color: var(--projects-container-bg);
 }
+
+.projects article{
+    margin:1rem;
+    margin-top: 2rem;
+    background-color: var(--article-bg);
+    padding: 1rem;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.projects article:hover{
+    transform: scale(1.05);
+}
+
+.projects article img{
+    width: 290px;
+    height: 200px;
+}
+
+
+
+@media (max-width: 767px) {
+
+    .intro{
+        margin-top: 1rem;
+        padding: 1rem;
+    }
+
+    .projects article {
+        text-align: center;
+    }
+
+
+}
+
+/* ----- FOOTER ----- */
+
+.footer{
+    margin-top: 2rem;
+    padding: 1rem;
+    border-top: 1px solid transparent;
+    background: var(--footer-bg);
+    text-align: center;
+}
+
+/* ----- END FOOTER ----- */
