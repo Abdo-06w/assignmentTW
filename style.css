@@ -1,16 +1,23 @@
 :root{
     --nav-bg: rgba(255, 255, 255, 0.6);
     --nav-color: rgb(73, 96, 129);
-    --footer-bg: red;
 
-    --projects-container-bg: rgba(255, 255, 255, 0.316);
-    --intro-bg: cyan;
-    --article-bg: yellow;
+    --glass-bg: rgba(255, 255, 255, 0.25);
+    --glass-border: rgba(255, 255, 255, 0.35);
 
 }
 
 body {
     padding-top: 4rem;
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #d0dae3,
+        #e2e8f0,
+        #f1f5f9,
+        #ffffff
+    );
+    background-attachment: fixed;
 }
 
 /* ----- NAVBAR ----- */
@@ -69,17 +76,15 @@ body {
     text-align: center; 
     margin-top: 2rem;
     padding: 2rem;
-    background-color: var(--intro-bg);
 }
 
 .projects{
-    background-color: var(--projects-container-bg);
+    margin-top: 2rem;
 }
 
 .projects article{
     margin:1rem;
     margin-top: 2rem;
-    background-color: var(--article-bg);
     padding: 1rem;
     border-radius: 10px;
     transition: all 0.3s ease;
@@ -118,17 +123,14 @@ body {
     text-align: center; 
     margin-top: 2rem;
     padding: 2rem;
-    background-color: red;
 }
 
 .hobbies{
-    background-color: blue;
     margin-top: 2rem;
     padding: 2rem;
 }
 
 .hobbies-div{
-    background-color: aqua;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -137,17 +139,14 @@ body {
 }
 
 .skills{
-    background-color: green;
     padding: 1rem;
 }
 
 .tech{
-    background-color: yellow;
     padding: 1rem;
 }
 
 .goals{
-    background-color: purple;
     padding: 1rem;
 }
 
@@ -173,27 +172,32 @@ body {
 /* ------------ CONTACT CSS ------------ */
 
 .form{
-    background-color: yellow;
     padding: 1rem;
 }
 
 .socials{
-    background-color: blue;
     padding: 1rem;
 }
 
 /* ------------ END CONTACT CSS ------------ */
 
-
-
-
-
-
-
-
-
-
-
+.intro,
+.projects,
+.projects article,
+.about,
+.hobbies,
+.skills,
+.tech,
+.goals,
+.form,
+.socials
+ {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 16px;
+}
 
 
 /* ----- FOOTER ----- */
@@ -202,8 +206,8 @@ body {
     margin-top: 2rem;
     padding: 1rem;
     border-top: 1px solid transparent;
-    background: var(--footer-bg);
     text-align: center;
+    border-top: 1px solid black;
 }
 
 /* ----- END FOOTER ----- */
