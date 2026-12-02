@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
     <title>Contact Me | My Website</title>
 </head>
-<body>
+<body class="d-flex flex-column min-vh-100">
 
     <!-----navbar----->
     <nav class="nav">
@@ -24,37 +24,55 @@
             </div>   
     </nav>
 
-    <section>
-        <h1>Contact Me</h1>
+    <main class="flex-grow-1">
 
-        <form action="#" method="post">
+        <section class="form container my-4">
 
-            <label for="username">Username:</label>
-            <input type="text" id="username" name="username" placeholder="Enter Your Username" required>
+            <h1 class="mb-4">Contact Me</h1>
 
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" placeholder="Enter Your Email" required>
+            <form action="#" method="post">
+                <div class="mb-3">
+                    <label for="username" class="form-label">Username:</label>
+                    <input type="text" class="form-control"
+                        id="username" name="username"
+                        placeholder="Enter Your Username" required>
+                </div>
 
-            <label for="message">Message:</label>
-            <textarea name="message" id="message" placeholder="Enter A Message Here" required></textarea>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email:</label>
+                    <input type="email" class="form-control"
+                        id="email" name="email"
+                        placeholder="Enter Your Email" required>
+                </div>
 
-            <button type="submit">Send</button>
+                <div class="mb-3">
+                    <label for="message" class="form-label">Message:</label>
+                    <textarea class="form-control"
+                            name="message" id="message"
+                            rows="4"
+                            placeholder="Enter A Message Here" required></textarea>
+                </div>
 
-        </form>
-    </section>
+                <button type="submit" class="btn btn-primary">Send</button>
+            </form>
 
-    <section>
-        <h2>You Can Find Me Here Too</h2>
-        <ul>
-            <li><a href="#">Github</a></li>
-            <li><a href="#">Linkedin</a></li>
-            <li><a href="#">X</a></li>
-        </ul>
-    </section>
+        </section>
+
+        <section class="socials container my-4">
+            <h2 class="mb-3">You Can Find Me Here Too</h2>
+
+            <div class="d-flex flex-wrap gap-2">
+                <a href="#" class="btn btn-dark">GitHub</a>
+                <a href="#" class="btn btn-primary">LinkedIn</a>
+                <a href="#" class="btn btn-outline-dark">X</a>
+            </div>
+        </section>
+
+    </main>
 
     <!-----footer----->
-    <footer class="footer">
-        <p>&copy; 2026 My Webssite</p>
+    <footer class="footer container">
+        <p>&copy; 2026 My Website</p>
     </footer>
   
 </body>

@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
     <title>Home | My Website</title>
 </head>
-<body>
+<body class="d-flex flex-column min-vh-100">
 
     <!-----navbar----->
     <nav class="nav">
@@ -24,43 +24,47 @@
             </div>   
     </nav> 
 
-    <section class="intro container">
-        <h1>Lorem ipsum</h1>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-    </section>
+    <main class="flex-grow-1">
 
-    <section class="projects container">
+        <section class="intro container">
+            <h1>Lorem ipsum</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </section>
 
-        <div class="projects-title">
-            <h1>My projects</h1>
-            <p>other projects in progress...</p>
-        </div>    
+        <section class="projects container">
 
-        <div class="row g-4 justify-content-center">
-            <article class="col-12 col-md-6 col-lg-4">
-                <h3>Project 1</h3>
+            <div class="projects-title">
+                <h1>My projects</h1>
+                <p>other projects in progress...</p>
+            </div>    
 
-                <figure>
-                    <img src="/img/project1.jpg" alt="progetto 1">
-                    <figcaption>info progetto 1</figcaption>
-                </figure>
-                <p>You can see it <a href="#">here</a></p>
+            <div class="row g-4 justify-content-center">
+                <article class="col-12 col-md-6 col-lg-4">
+                    <h3>Project 1</h3>
 
-            </article>
+                    <figure>
+                        <img src="/img/project1.jpg" alt="progetto 1">
+                        <figcaption>info progetto 1</figcaption>
+                    </figure>
+                    <p>You can see it <a href="#">here</a></p>
 
-            <article class="col-12 col-md-6 col-lg-4">
-                <h3>Project 2</h3>
+                </article>
 
-                <figure>
-                    <img src="img/project2.jpg" alt="progetto 2">
-                    <figcaption>info progetto 2</figcaption>
-                </figure>
-                <p>You can see it <a href="#">here</a></p>
-                
-            </article>
-        </div>
+                <article class="col-12 col-md-6 col-lg-4">
+                    <h3>Project 2</h3>
 
-    </section>
+                    <figure>
+                        <img src="img/project2.jpg" alt="progetto 2">
+                        <figcaption>info progetto 2</figcaption>
+                    </figure>
+                    <p>You can see it <a href="#">here</a></p>
+                    
+                </article>
+            </div>
+
+        </section>
+
+    </main>
 
     <!-----footer----->
     <footer class="footer container">

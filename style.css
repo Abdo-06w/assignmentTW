@@ -170,6 +170,20 @@ body {
 
 /* ------------ END ABOUT CSS ------------ */
 
+/* ------------ CONTACT CSS ------------ */
+
+.form{
+    background-color: yellow;
+    padding: 1rem;
+}
+
+.socials{
+    background-color: blue;
+    padding: 1rem;
+}
+
+/* ------------ END CONTACT CSS ------------ */
+
 
 
 
