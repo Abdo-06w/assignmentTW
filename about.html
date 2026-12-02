@@ -24,7 +24,7 @@
             </div>   
     </nav>
 
-    <section>
+    <section class="about container">
         <h1>About Me</h1>
         <p> 
            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
@@ -33,58 +33,61 @@
            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
         </p>
         
-        <h2>My education</h2>
+        <h3>My education</h3>
         <p>Lorem ipsum dolor sit amet</p>
 
     </section>
 
-    <section>
+    <section class="hobbies container">
         <h2>My hobbies</h2>
 
-        <article>
-            <h3>Coding</h3>
+        <div class="hobbies-div">
+            <article >
+                <h3>Coding</h3>
 
-            <figure>
-                <img src="/img/coding.jpg" alt="coding" width="300" height="200">
-                <figcaption>Coding</figcaption>
-            </figure>
-        </article>
+                <figure>
+                    <img src="/img/coding.jpg" alt="coding" width="300" height="200">
+                    <figcaption>Coding</figcaption>
+                </figure>
+            </article>
 
-        <article>
-            <h3>Sport</h3>
+            <article >
+                <h3>Sport</h3>
 
-            <figure>
-                <img src="/img/sport.jpg" alt="Sport" width="300" height="200">
-                <figcaption>Playing sport</figcaption>
-            </figure>
-        </article>
+                <figure>
+                    <img src="/img/sport.jpg" alt="Sport" width="300" height="200">
+                    <figcaption>Playing sport</figcaption>
+                </figure>
+            </article>
 
-        <article>
-            <h3>Travel</h3>
+            <article >
+                <h3>Travel</h3>
 
-            <figure>
-                <img src="/img/traveling.jpg" alt="Travel" width="300" height="200">
-                <figcaption>Traveling</figcaption>
-            </figure>
-        </article>
+                <figure>
+                    <img src="/img/traveling.jpg" alt="Travel" width="300" height="200">
+                    <figcaption>Traveling</figcaption>
+                </figure>
+            </article>
+        </div>
 
     </section>
 
-    <section>
-        <h2>My skills</h2>
+    <section class="skills container my-4">
+        <h2 class="mb-3">My skills</h2>
 
-        <ul>
-            <li>skill 1</li>
-            <li>skill 2</li>
-            <li>skill 3</li>
+        <ul class="list-group">
+            <li class="list-group-item">Skill 1</li>
+            <li class="list-group-item">Skill 2</li>
+            <li class="list-group-item">Skill 3</li>
         </ul>
     </section>
 
-    <section>
-        <h2>Favourite Technologies</h2>
+    <section class="tech container my-4">
 
-        <table>
-            <thead>
+        <h2 class="mb-3">Favourite Technologies</h2>
+
+        <table class="table table-striped table-hover">
+            <thead class="table-dark">
                 <tr>
                     <th>Technology</th>
                     <th>Category</th>
@@ -108,16 +111,39 @@
 
     </section>
 
-    <section>
-        <h2>My goals</h2>
-        <p>G1</p>
-        <p>G2</p>
-        <p>G3</p>
+    <section class="goals container my-4">
+        <h2 class="mb-3">My goals</h2>
+
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <p class="card-text">G1</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <p class="card-text">G2</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <p class="card-text">G3</p>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
     <!-----footer----->
-    <footer class="footer">
-        <p>&copy; 2026 My Webssite</p>
+    <footer class="footer container">
+        <p>&copy; 2026 My Website</p>
     </footer>
     
 </body>
